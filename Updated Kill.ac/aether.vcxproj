@@ -1,0 +1,377 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Cache\Cache.cpp" />
+    <ClCompile Include="Core\Combat\Combat.cpp" />
+    <ClCompile Include="Core\Config.cc" />
+    <ClCompile Include="Core\Core.cpp" />
+    <ClCompile Include="Core\Settings.cpp" />
+    <ClCompile Include="Drawing\DrawCollectable.cpp" />
+    <ClCompile Include="Drawing\DrawCorpses.cpp" />
+    <ClCompile Include="Drawing\Drawing.cpp" />
+    <ClCompile Include="Drawing\DrawInventory.cpp" />
+    <ClCompile Include="Drawing\DrawOres.cpp" />
+    <ClCompile Include="Drawing\DrawPlayers.cpp" />
+    <ClCompile Include="Drawing\DrawVehicle.cpp" />
+    <ClCompile Include="Drawing\MapRadar.cpp" />
+    <ClCompile Include="Drawing\RaidIcons.cpp" />
+    <ClCompile Include="Hooks\Functions\AntiHack.cpp" />
+    <ClCompile Include="Hooks\Functions\ClientInput.cpp" />
+    <ClCompile Include="Hooks\Functions\ClientLateUpdate.cpp" />
+    <ClCompile Include="Hooks\Functions\DebugCamera.cpp" />
+    <ClCompile Include="Hooks\Functions\GetTransform.cpp" />
+    <ClCompile Include="Hooks\Functions\IsConnected.cpp" />
+    <ClCompile Include="Hooks\Functions\LateUpdate.cpp" />
+    <ClCompile Include="Hooks\Functions\LaunchProjectile.cpp" />
+    <ClCompile Include="Hooks\Functions\LogMessageReceived.cpp" />
+    <ClCompile Include="Hooks\Functions\OnViewmodelEvent.cpp" />
+    <ClCompile Include="Hooks\Functions\PlayerTick.cpp" />
+    <ClCompile Include="Hooks\Functions\ProcessAttack.cpp" />
+    <ClCompile Include="Hooks\Functions\ProjectileAttack.cpp" />
+    <ClCompile Include="Hooks\Functions\ProjectileHandler.cpp" />
+    <ClCompile Include="Hooks\Functions\ProjectileShoot.cpp" />
+    <ClCompile Include="Hooks\Functions\ProjectileUpdate.cpp" />
+    <ClCompile Include="Hooks\Functions\Sky.cpp" />
+    <ClCompile Include="Hooks\Functions\TryToMove.cpp" />
+    <ClCompile Include="Hooks\Hooks.cpp" />
+    <ClCompile Include="Il2Cpp\Il2Cpp.cpp" />
+    <ClCompile Include="Il2Cpp\Il2CppNew.cpp" />
+    <ClCompile Include="Net\ConfigManager.cpp" />
+    <ClCompile Include="Net\data.cpp" />
+    <ClCompile Include="Net\miniz.c">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Net\mutex\smutex.cpp" />
+    <ClCompile Include="Net\net.cpp" />
+    <ClCompile Include="Net\offsets.cpp" />
+    <ClCompile Include="Net\reader.cpp" />
+    <ClCompile Include="Net\steam_session.cpp" />
+    <ClCompile Include="Net\writer.cpp" />
+    <ClCompile Include="Renderer\ImGui\Color.cpp" />
+    <ClCompile Include="Renderer\ImGui\imgui.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Renderer\ImGui\imgui_draw.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Renderer\ImGui\imgui_tables.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Renderer\ImGui\imgui_widgets.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Renderer\ImGui\UnityImGui.cpp" />
+    <ClCompile Include="Renderer\Menu\Menu.cpp" />
+    <ClCompile Include="SDK\AssetBundle.cpp" />
+    <ClCompile Include="SDK\AttackEntity.cpp" />
+    <ClCompile Include="SDK\BaseCombatEntity.cpp" />
+    <ClCompile Include="SDK\BaseEntity.cpp" />
+    <ClCompile Include="SDK\BaseNetworkable.cpp" />
+    <ClCompile Include="SDK\BasePlayer.cpp" />
+    <ClCompile Include="SDK\BaseProjectile.cpp" />
+    <ClCompile Include="SDK\CachedSDK.cpp" />
+    <ClCompile Include="SDK\Camera.cpp" />
+    <ClCompile Include="SDK\Component.cpp" />
+    <ClCompile Include="SDK\GameManager.cpp" />
+    <ClCompile Include="SDK\GamePhysics.cpp" />
+    <ClCompile Include="SDK\HeldEntity.cpp" />
+    <ClCompile Include="SDK\Input.cpp" />
+    <ClCompile Include="SDK\LocalPlayer.cpp" />
+    <ClCompile Include="SDK\ModelState.cpp" />
+    <ClCompile Include="SDK\Object.cpp" />
+    <ClCompile Include="SDK\PlayerEyes.cpp" />
+    <ClCompile Include="SDK\PlayerModel.cpp" />
+    <ClCompile Include="SDK\PlayerWalkMovement.cpp" />
+    <ClCompile Include="SDK\Projectile.cpp" />
+    <ClCompile Include="SDK\Screen.cpp" />
+    <ClCompile Include="SDK\SocketShit.cpp" />
+    <ClCompile Include="SDK\TerrainMeta.cpp" />
+    <ClCompile Include="SDK\TerrainHeightMap.cpp" />
+    <ClCompile Include="SDK\TerrainSplatMap.cpp" />
+    <ClCompile Include="SDK\TerrainTopologyMap.cpp" />
+    <ClCompile Include="SDK\TerrainTexturing.cpp" />
+    <ClCompile Include="SDK\MapImageRenderer.cpp" />
+    <ClCompile Include="SDK\World_Static.cpp" />
+    <ClCompile Include="SDK\Time.cpp" />
+    <ClCompile Include="SDK\Transform.cpp" />
+    <ClCompile Include="Utils\aes.c">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Utils\debugconsole.cpp" />
+    <ClCompile Include="Utils\o1heap.c">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Utils\xxhash.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="WinApi\crt.cpp">
+      <WholeProgramOptimization Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</WholeProgramOptimization>
+    </ClCompile>
+    <ClCompile Include="WinApi\crt_math.cpp">
+      <WholeProgramOptimization Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</WholeProgramOptimization>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="Utils\memory.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">/GR- %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="WinApi\vc_runtime.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Cache\Cache.h" />
+    <ClInclude Include="Cache\Entities.h" />
+    <ClInclude Include="Cache\Enums.h" />
+    <ClInclude Include="Core\Combat\Combat.h" />
+    <ClInclude Include="Core\Config.h" />
+    <ClInclude Include="Core\Core.h" />
+    <ClInclude Include="Core\Settings.h" />
+    <ClInclude Include="Drawing\DrawCollectable.h" />
+    <ClInclude Include="Drawing\RaidIcons.h" />
+    <ClInclude Include="Drawing\DrawCorpses.h" />
+    <ClInclude Include="Drawing\Drawing.h" />
+    <ClInclude Include="Drawing\DrawInventory.h" />
+    <ClInclude Include="Drawing\DrawOres.h" />
+    <ClInclude Include="Drawing\DrawPlayers.h" />
+    <ClInclude Include="Drawing\DrawVehicle.h" />
+    <ClInclude Include="Drawing\MapRadar.h" />
+    <ClInclude Include="Hooks\Functions\AntiHack.h" />
+    <ClInclude Include="Hooks\Functions\DebugCamera.h" />
+    <ClInclude Include="Hooks\Functions\ProjectileHandler.h" />
+    <ClInclude Include="Hooks\Hooks.h" />
+    <ClInclude Include="Il2Cpp\Il2Cpp.h" />
+    <ClInclude Include="Il2Cpp\Il2CppNew.h" />
+    <ClInclude Include="Il2Cpp\il2cpp_defs.h" />
+    <ClInclude Include="Il2Cpp\Offsets.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamApps.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamClient.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamFriends.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamGameserver.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamGameServerStats.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamMasterServerUpdater.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamMatchMaking.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamNetworking.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamNetworkingSockets.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamNetworkingTypes.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamRemoteStorage.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamUser.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamUserStats.h" />
+    <ClInclude Include="Net\3rd_party\steam\ISteamUtils.h" />
+    <ClInclude Include="Net\3rd_party\steam\matchMakingTypes.h" />
+    <ClInclude Include="Net\3rd_party\steam\steamClientPublic.h" />
+    <ClInclude Include="Net\3rd_party\steam\steamTypes.h" />
+    <ClInclude Include="Net\3rd_party\steam\steam_api.h" />
+    <ClInclude Include="Net\3rd_party\steam\steam_gameserver.h" />
+    <ClInclude Include="Net\config.h" />
+    <ClInclude Include="Net\ConfigManager.h" />
+    <ClInclude Include="Net\data.h" />
+    <ClInclude Include="Net\file_share.h" />
+    <ClInclude Include="Net\fnv1a.h" />
+    <ClInclude Include="Net\miniz.h" />
+    <ClInclude Include="Net\mutex\mutex_misc.hpp" />
+    <ClInclude Include="Net\mutex\recursive_mutex.hpp" />
+    <ClInclude Include="Net\mutex\scoped_mutex.hpp" />
+    <ClInclude Include="Net\mutex\smutex.hpp" />
+    <ClInclude Include="Net\net.h" />
+    <ClInclude Include="Net\offsets.h" />
+    <ClInclude Include="Net\reader.h" />
+    <ClInclude Include="Net\singleton.h" />
+    <ClInclude Include="Net\steam_session.h" />
+    <ClInclude Include="Net\writer.h" />
+    <ClInclude Include="Renderer\ImGui\Color.h" />
+    <ClInclude Include="Renderer\ImGui\fonts.h" />
+    <ClInclude Include="Renderer\ImGui\imconfig.h" />
+    <ClInclude Include="Renderer\ImGui\imgui.h" />
+    <ClInclude Include="Renderer\ImGui\imgui_internal.h" />
+    <ClInclude Include="Renderer\ImGui\imgui_settings.h" />
+    <ClInclude Include="Renderer\ImGui\imstb_rectpack.h" />
+    <ClInclude Include="Renderer\ImGui\imstb_textedit.h" />
+    <ClInclude Include="Renderer\ImGui\imstb_truetype.h" />
+    <ClInclude Include="Renderer\ImGui\menus.h" />
+    <ClInclude Include="Renderer\ImGui\unicodes.hpp" />
+    <ClInclude Include="Renderer\ImGui\UnityImGui.h" />
+    <ClInclude Include="Renderer\ImGui\UnityImGuiEnums.h" />
+    <ClInclude Include="Renderer\Menu\key_inputs.h" />
+    <ClInclude Include="Renderer\Menu\Menu.h" />
+    <ClInclude Include="SDK\AssetBundle.h" />
+    <ClInclude Include="SDK\AssetBytes.h" />
+    <ClInclude Include="SDK\AttackEntity.h" />
+    <ClInclude Include="SDK\BaseCombatEntity.h" />
+    <ClInclude Include="SDK\BaseEntity.h" />
+    <ClInclude Include="SDK\BaseNetworkable.h" />
+    <ClInclude Include="SDK\BasePlayer.h" />
+    <ClInclude Include="SDK\BaseProjectile.h" />
+    <ClInclude Include="SDK\CachedSDK.h" />
+    <ClInclude Include="SDK\Camera.h" />
+    <ClInclude Include="SDK\Component.h" />
+    <ClInclude Include="SDK\GameManager.h" />
+    <ClInclude Include="SDK\GamePhysics.h" />
+    <ClInclude Include="SDK\HeldEntity.h" />
+    <ClInclude Include="SDK\Input.h" />
+    <ClInclude Include="SDK\LocalPlayer.h" />
+    <ClInclude Include="SDK\ModelState.h" />
+    <ClInclude Include="SDK\Object.h" />
+    <ClInclude Include="SDK\PlayerEyes.h" />
+    <ClInclude Include="SDK\PlayerModel.h" />
+    <ClInclude Include="SDK\PlayerWalkMovement.h" />
+    <ClInclude Include="SDK\Projectile.h" />
+    <ClInclude Include="SDK\Screen.h" />
+    <ClInclude Include="SDK\SDKIncludes.h" />
+    <ClInclude Include="SDK\SocketShit.h" />
+    <ClInclude Include="SDK\TerrainMeta.h" />
+    <ClInclude Include="SDK\Time.h" />
+    <ClInclude Include="SDK\Transform.h" />
+    <ClInclude Include="StackSpoof\builder.h" />
+    <ClInclude Include="StackSpoof\helpers.h" />
+    <ClInclude Include="StackSpoof\impl.h" />
+    <ClInclude Include="StackSpoof\nt.h" />
+    <ClInclude Include="StackSpoof\search.h" />
+    <ClInclude Include="StackSpoof\stack.h" />
+    <ClInclude Include="StackSpoof\utils.h" />
+    <ClInclude Include="Utils\aes.h" />
+    <ClInclude Include="Utils\aes.hpp" />
+    <ClInclude Include="Utils\cbuffer.h" />
+    <ClInclude Include="Utils\debugconsole.h" />
+    <ClInclude Include="Utils\detail.h" />
+    <ClInclude Include="Utils\hash.h" />
+    <ClInclude Include="Utils\json.h" />
+    <ClInclude Include="Utils\lazy_importer.h" />
+    <ClInclude Include="Utils\math.h" />
+    <ClInclude Include="Utils\md5.h" />
+    <ClInclude Include="Utils\memory.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="Utils\o1heap.h" />
+    <ClInclude Include="Utils\stack.h" />
+    <ClInclude Include="Utils\TidMap.h" />
+    <ClInclude Include="Utils\xorstr.h" />
+    <ClInclude Include="Utils\xxhash.h" />
+    <ClInclude Include="WinApi\crt.h" />
+    <ClInclude Include="WinApi\singleton.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="StackSpoof\native.masm">
+      <FileType>Document</FileType>
+    </MASM>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{14cee1a1-5c1a-4ecc-91dc-618666acbda0}</ProjectGuid>
+    <RootNamespace>RustInternalRecode</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>RustInternal</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>NotSet</CharacterSet>
+    <SpectreMitigation>false</SpectreMitigation>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.props" />
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <GenerateManifest>false</GenerateManifest>
+    <IncludePath>$(IncludePath)</IncludePath>
+    <IgnoreImportLibrary>false</IgnoreImportLibrary>
+    <EmbedManifest>false</EmbedManifest>
+    <TargetName>internal</TargetName>
+    <OutDir>.\build\bin</OutDir>
+    <IntDir>.\build</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <ConformanceMode>false</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <ExceptionHandling>false</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <OmitFramePointers>true</OmitFramePointers>
+      <FavorSizeOrSpeed>Neither</FavorSizeOrSpeed>
+      <EnableFiberSafeOptimizations>true</EnableFiberSafeOptimizations>
+      <TranslateIncludes>false</TranslateIncludes>
+      <OmitDefaultLibName>false</OmitDefaultLibName>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <ControlFlowGuard>false</ControlFlowGuard>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <ProgramDataBaseFileName />
+      <LanguageStandard_C>stdclatest</LanguageStandard_C>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <MinimalRebuild>false</MinimalRebuild>
+      <UndefinePreprocessorDefinitions>%(UndefinePreprocessorDefinitions)</UndefinePreprocessorDefinitions>
+      <UseStandardPreprocessor>
+      </UseStandardPreprocessor>
+      <AdditionalIncludeDirectories>$(ProjectDir)</AdditionalIncludeDirectories>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PreprocessorDefinitions>_USER32_;_KERNEL32_;JM_XORSTR_DISABLE_AVX_INTRINSICS;_ATL_MIN_CRT;NDEBUG;_WINDOWS;_USRDLL;IMGUI_DEFINE_MATH_OPERATORS;NOMINMAX;JSON_NO_IO;DEFINE_JSON;DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/Zc:threadSafeInit- -D_HAS_EXCEPTIONS=0 /GR- %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <IgnoreAllDefaultLibraries>false</IgnoreAllDefaultLibraries>
+      <NoEntryPoint>false</NoEntryPoint>
+      <MergeSections>
+      </MergeSections>
+      <SpecifySectionAttributes>
+      </SpecifySectionAttributes>
+      <ProgramDatabaseFile />
+      <AdditionalOptions>/DEBUG:NONE /EMITPOGOPHASEINFO</AdditionalOptions>
+      <GenerateMapFile>true</GenerateMapFile>
+      <EntryPointSymbol>DllMain</EntryPointSymbol>
+      <MapExports>false</MapExports>
+      <LinkTimeCodeGeneration>
+      </LinkTimeCodeGeneration>
+      <DataExecutionPrevention>true</DataExecutionPrevention>
+      <AdditionalDependencies>$(CoreLibraryDependencies);%(AdditionalDependencies)</AdditionalDependencies>
+      <UseDynamicDebugging>false</UseDynamicDebugging>
+      <AssemblyDebug>false</AssemblyDebug>
+    </Link>
+    <ProjectReference>
+      <UseLibraryDependencyInputs>false</UseLibraryDependencyInputs>
+      <LinkLibraryDependencies>true</LinkLibraryDependencies>
+    </ProjectReference>
+    <Manifest>
+      <VerboseOutput>false</VerboseOutput>
+      <OutputManifestFile />
+    </Manifest>
+    <Xdcmake>
+      <DocumentLibraryDependencies>false</DocumentLibraryDependencies>
+    </Xdcmake>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="$(VCTargetsPath)\BuildCustomizations\masm.targets" />
+  </ImportGroup>
+</Project>
